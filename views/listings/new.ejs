@@ -1,0 +1,45 @@
+<% layout("/layouts/boilerplate") -%>
+<div class="row mt-3">
+    <div class="col-8 offset-2">
+    <h3>Create a New Listing</h3>
+    <form method="post" action="/listings" novalidate class="needs-validation" enctype="multipart/form-data">
+        <div class="mb-3">
+             <label for="title" class="form-label">Title:</label>
+             <input required class="form-control" name="listing[title]"  id="title" placeholder="Add a catchy title">
+             <div class="valid-feedback">Title Looks Stunning!</div>
+        </div>
+        <div class="mb-3">
+            <label required for="description" class="form-label">Description: </label>
+             <textarea required class="form-control" name="listing[description]" id="description"></textarea>
+             <div class="invalid-feedback">Pl. Enter a short Description</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="image" class="form-label">Upload Image</label> 
+            <input type="file" id="image" name="listing[image]" class="form-control" placeholder="Upload File" required>
+        </div>
+
+        <div class="row">
+            <div class="mb-3 col-md-4">
+            <label for="price" class="form-label">Enter Price per night</label>
+            <input required id="price" class="form-control" name="listing[price]" placeholder="1200">
+            <div class="invalid-feedback">Price Should be valid</div>
+        </div>
+        <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">Enter Country</label>
+             <input required id="country" class="form-control" name="listing[country]" placeholder="India">
+             <div class="invalid-feedback">Country Name Should be valid</div>
+        </div>
+    </div>
+        <div class="mb-3">
+            <label for="location" class="form-label">Enter location</label>
+            <input required id="location" class="form-control" name="listing[location]" placeholder="MUMBAI/LUCKNOW/NEW DELHI">
+            <div class="invalid-feedback">Location Name Should be valid</div>
+        </div>
+
+        <button class="btn btn-dark add-btn">Add</button>
+        <br>
+        <br>
+    </form>
+    </div>
+    </div>
